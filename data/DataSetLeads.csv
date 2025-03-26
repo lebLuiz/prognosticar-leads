@@ -1,0 +1,63 @@
+Name;Age;Gender;Revenue;Location;Interests;Frequency of online shopping;Purchasing behavior;Consumption history;Platforms
+João da Silva;22;Masculino;2500;Dois Vizinhos;Saúde, Arte, Tecnologia; Média;Realiza compra de creatina trimestralmente, Gastar com alimentação semanalmente;Roupas esportivas, Acessórios para academia;Facebook, Instagram, YouTube
+Rebeca Silva;27;Feminino;4085;Pato Branco;Educação, Construção, Saúde;Baixa;Compra livros e cursos online com frequência para aprimorar conhecimentos;Livros de negócios, Cursos online, Assinatura de revistas;Instagram, TikTok, YouTube
+Silvia Nascimento;32;Feminino;2000;Francisco Beltrão;Alimentação, Finanças, Tecnologia;Alta;Assina serviços de streaming e compra aparelhos tecnológicos regularmente.;Jaquetas, Botas, Relógios sofisticados, Perfumes e cosméticos;X, WhatsApp, TikTok
+Fernando Pereira;27;Masculino;45509;Manaus;Construção, Pets;Alta;Compra suplementos esportivos mensalmente e roupas fitness a cada 3 meses;Livros de negócios, Cursos online, Assinatura de revistas;Instagram, Discord, X, Facebook
+Carlos Ferreira;65;Masculino;28139;Belo Horizonte;Moda, Financeiro;Média;Assina serviços de streaming e compra gadgets tecnológicos regularmente;Tintas, Ferramentas elétricas, Material de construção;Blogs, Facebook, Discord
+Fernando Costa;26;Masculino;41093;Porto Alegre;Entretenimento, Pets;Baixa;Prefere lojas físicas, mas compra eletrodomésticos online após muita pesquisa;Livros de negócios, Cursos online, Assinatura de revistas;Instagram
+Larissa Martins;24;Feminino;24089;Salvador;Entretenimento, Educação;Média;Faz compras impulsivas em apps de moda e acessórios;Brinquedos interativos, Ração premium para cães;Instagram, TikTok, Pinterest, WhatsApp
+Thais Carla;32;Feminino;46737;Rio de Janeiro;Alimentação, Financeiro;Baixa;Prefere lojas físicas, mas compra eletrodomésticos online após muita pesquisa;Livros de negócios, Cursos online, Assinatura de revistas;WhatsApp, TikTok
+Fernando da Silva;28;Masculino;1107;Florianópolis;Pets, Moda, Saúde;Baixa;Compra brinquedos e itens para pets a cada dois meses;Eletrodomésticos, Móveis planejados;TikTok, WhatsApp, Facebook
+Wosvaldo de Noronha;72;Masculino;3000;Rio de Janeiro;Entretenimento, Automobilismo, Ferramentas de casa, Construção;Média;Compra materiais de construção regularmente para seu negócio;Tintas, Ferramentas elétricas, Material de construção;Instagram, Facebook
+Sr. Erandir Silveira;67;Masculino;3909;Fortaleza;Construção, Tecnologia, Academia, Saúde;Média;Compra alimentos orgânicos semanalmente e assina um clube de vinhos;Fones de ouvido, Smartwatches, Consoles de videogame e aparelhos eletrônicos;Instagram, Discord, X
+Dra. Stella da Mota;21;Feminino;14387;Pacheco;Móveis, Automobilismo;Baixa;Adquire produtos de limpeza e higiene;Roupas esportivas, Acessórios para esportes aquáticos, Equipamentos de ginástica;Facebook, YouTube
+Olívia Fogaça;48;Feminino;10976;Cardoso do Campo;Educação, Sustentabilidade;Média;Adquire produtos de indústria;Tintas, Pincéis, Rolos de pintura;Telegram
+João Dias;24;Masculino;11463;Guerra de Pacheco;Brinquedos;Baixa;Adquire produtos de indústria;Carros elétricos, Bicicletas, Acessórios para carros;Pinterest, WeChat, YouTube
+Alana da Paz;47;Feminino;5402;Guerra da Prata;Moda, Educação, Livros;Alta;Adquire produtos de jardinagem;Sementes de plantas aromáticas, Vasos decorativos, Fertilizantes;Instagram, LinkedIn, Blogs
+Nicole Aparecida;44;Feminino;9723;Monteiro de Fernandes;Jardinagem, Arte, Sustentabilidade;Baixa;Compra produtos de tecnologia mensalmente;Máquina de costura, Tecido, Linha;SnapChat, X
+Arthur Melo;32;Masculino;17963;da Cunha;Automobilismo, Arte, Saúde;Baixa;Compra produtos de tecnologia mensalmente;Instrumentos musicais, Partituras, Aulas de música;SnapChat, Twitch, Blogs
+Davi Lucas Porto;23;Masculino;4058;Farias;Casa e Decoração, Cinema;Média;Investe em produtos para viagens;Bola de futebol, Tênis de corrida, Raquete de tênis;WeChat, LinkedIn, Pinterest
+Milena Fernandes;29;Feminino;7271;Vargas;Pets;Média;Compra Whey Protein e BCAA para academia;Tintas acrílicas, Canetas, Papel;LinkedIn, TikTok
+Marcela Vargas;26;Feminino;8665;Costa;Arte, Ferramentas, Viagens;Média;Investe em produtos de moda e acessórios;Bicicletas elétricas, Patins, Skate;SnapChat, Blogs
+Carolina Rios;54;Feminino;8144;da Rosa da Prata;Esportes, Fitness, Móveis;Média;Adquire produtos de finanças para estudos;Tintas acrílicas, Canetas, Papel;Facebook, YouTube, Telegram
+Lucca Azevedo;24;Masculino;12551;Ramos Grande;Construção;Alta;Compra móveis para casa;Bicicletas elétricas, Patins, Skate;Blogs, LinkedIn, WhatsApp
+Ana Luiza Moura;32;Feminino;14514;Farias;Automobilismo;Baixa;Adquire produtos de finanças para estudos;Livros de autoajuda, Podcasts sobre desenvolvimento pessoal;WeChat, YouTube, WhatsApp
+Ana Clara Vargas;32;Feminino;19272;Castro;Jardinagem;Baixa;Adquire suplementos regularmente;Bola de futebol, Tênis de corrida, Raquete de tênis;Instagram, YouTube
+Caleb Dias;19;Masculino;13514;Barbosa;Construção;Alta;Compra produtos de cinema e música;Produtos de limpeza ecológica, Embalagens reutilizáveis;Twitch, Facebook, TikTok
+Kevin da Cunha;55;Masculino;4116;Costa;Moda, Casa e Decoração, Brinquedos;Média;Adquire produtos de arte para suas pinturas frequentemente;Carros elétricos, Bicicletas, Acessórios para carros;TikTok, SnapChat, WeChat
+Juliana Campos;58;Feminino;9350;Siqueira;Tecnologia, Supermercado;Média;Compra produtos de supermercado para sua casa;Produtos para pets, Produtos de decoração;WeChat, WhatsApp
+Theo Caldeira;23;Masculino;4394;Macedo Grande;Pets, Esportes;Alta;Investe em brinquedos para crianças trimestralmente;Alimentos saudáveis, Produtos sustentáveisProdutos de beleza, Produtos de limpeza;Twitch, X, Discord
+Yan Porto;26;Masculino;8231;Viana;Saúde, Automobilismo;Alta;Adquire produtos de jardinagem;Máquina de costura, Tecido, Linha;Discord, Reddit, Facebook
+Isaque Novais;31;Masculino;2538;Moraes;Automobilismo, Fitness, Esportes;Média;Compra produtos de construção;Bola de futebol, Tênis de corrida, Raquete de tênis;Facebook, TikTok, WhatsApp
+Luna Montenegro;60;Feminino;11938;da Cunha;Saúde, Automobilismo;Média;Investe em produtos esportivos;Ingressos para cinema, Blu-ray, Pop corn;Twitch, Reddit, LinkedIn
+Luiz Henrique Novaes;52;Masculino;6508;da Rosa;Fitness, Viagens, Moda;Alta;Adquire produtos de arte para suas pinturas frequentemente;Materiais de construção sustentáveis, Painéis solares, Sistemas de captação de água da chuva;YouTube, Discord
+Guilherme da Luz;19;Masculino;9416;Santos;Moda, Casa e Decoração;Alta;Investe em produtos sustentáveis;Alimentos saudáveis, Produtos sustentáveisProdutos de beleza, Produtos de limpeza;WeChat, SnapChat, TikTok
+Pedro Miguel Ferreira;37;Masculino;9993;Ribeiro;Brinquedos, Móveis, Finanças;Baixa;Adquire produtos de jardinagem;Máquinas de musculação, Roupas esportivas, Suplementos;YouTube, Reddit, Instagram
+Sr. Thales Cavalcante;33;Masculino;1109;da Cunha da Serra;Casa e Decoração;Baixa;Adquire produtos de pets para seu animal de estimação;Livros técnicos, Softwares, E-books;Pinterest, YouTube, Reddit, Instagram
+Eloah Duarte;28;Feminino;12589;Duarte de Cavalcante;Ferramentas, Jardinagem;Alta;Adquire produtos de finanças para estudos;Produtos para pets, Produtos de decoração;Pinterest, Instagram, Telegram
+Maysa Vasconcelos;51;Feminino;3145;da Mata;Indústria, Construção;Alta;Investe em produtos sustentáveis;Instrumentos musicais, Partituras, Aulas de música;X, TikTok, YouTube
+Srta. Lara Mendes;29;Feminino;19930;Gonçalves Verde;Construção;Média;Adquire produtos de finanças para estudos;Vinhos, Queijos, Especiarias;X, Facebook
+Hadassa Monteiro;32;Feminino;18456;Freitas;Construção, Jardinagem;Baixa;Investe em ferramentas para casa;Suplementos, Equipamentos de academia;WeChat, WhatsApp
+Sr. Enrico Cavalcante;45;Masculino;14082;das Neves;Pets, Moda;Média;Compra produtos de tecnologia mensalmente;Bicicletas elétricas, Patins, Skate;Instagram, YouTube, Facebook
+Pedro Henrique Fonseca;23;Masculino;16781;Vieira da Prata;Construção;Média;Adquire produtos de arte para suas pinturas frequentemente;Cursos online de idiomas, Plataformas de ensino à distância, Livros em outros idiomas;LinkedIn, Instagram
+Srta. Maysa da Rocha;52;Feminino;19551;da Rocha;Gastronomia, Indústria, Música;Alta;Compra Whey Protein e BCAA para academia;Mapa-múndi, Mala de viagem, Adaptador de tomada;YouTube, Facebook
+Ester da Luz;34;Feminino;16665;Cassiano Paulista;Gastronomia;Média;Compra móveis para casa;Sementes de plantas aromáticas, Vasos decorativos, Fertilizantes;Telegram, YouTube
+Luiza Andrade;45;Feminino;6028;Abreu;Pets, Supermercado;Baixa;Adquire produtos de indústria;Materiais de artesanato, Tintas para tecido, Máquina de costura;WhatsApp, YouTube, TikTok
+Felipe Barros;60;Masculino;15071;Ramos de Aragão;Moda, Ferramentas;Alta;Investe em materiais educativos;Serra, Furadeira, Parafusadeira;SnapChat, YouTube, Pinterest
+Arthur Miguel da Rosa;44;Masculino;12326;Carvalho;Livros;Média;Adquire produtos de pets para seu animal de estimação;Tintas acrílicas, Canetas, Papel;TikTok, WhatsApp
+Allana Lima;19;Feminino;17692;Cassiano;Moda, Arte;Baixa;Investe em produtos de moda e acessórios;Alimentos saudáveis, Produtos sustentáveisProdutos de beleza, Produtos de limpeza;Twitch, LinkedIn, X
+Rhavi Monteiro;34;Masculino;15956;Teixeira;Jardinagem;Alta;Adquire produtos de pets para seu animal de estimação;Sofá, Mesa de jantar, Cama;Instagram, YouTube, LinkedIn
+Kevin Leão;48;Masculino;3127;Nascimento;Finanças, Arte;Alta;Compra produtos de decoração;Ração, Brinquedos para pets, Acessórios para pets;WeChat, Blogs, Facebook
+Rafaela Souza;48;Feminino;14676;da Cunha;Automobilismo, Gastronomia;Média;Compra produtos de automobilismo;Brinquedos educativos, Jogos de tabuleiro, Bonecas;Facebook
+Valentim Sales;59;Masculino;5384;Silva de Brito;Fitness, Pets, Moda;Média;Adquire produtos de indústria;Eletrodomésticos inteligentes, Assistentes virtuais, Sistemas de automação residencial;LinkedIn, Facebook
+Isabella Cunha;55;Feminino;15668;Moura;Música;Alta;Compra Whey Protein e BCAA para academia;Livros técnicos, Softwares, E-books;Instagram
+André Farias;33;Masculino;2072;Montenegro Alegre;Moda, Cinema, Educação;Baixa;Adquire produtos de limpeza e higiene;Tendas, Mochilas, Equipamentos de camping;Twitch, X, Discord, Linkedin
+Emanuella Cassiano;55;Feminino;2725;Guerra de Minas;Música, Casa e Decoração;Alta;Adquire produtos de indústria;Tintas acrílicas, Canetas, Papel;Instagram, Facebook, WhatsApp
+Lucas Gabriel Melo;18;Masculino;14569;Costela das Flores;Moda;Alta;Adquire produtos de arte para suas pinturas frequentemente;Roupas esportivas, Acessórios para esportes aquáticos, Equipamentos de ginástica;TikTok, Instagram
+Sra. Eloá da Mata;35;Feminino;10804;Aparecida de da Cruz;Brinquedos, Cinema;Média;Compra produtos de construção;Brinquedos educativos, Jogos de tabuleiro, Bonecas;LinkedIn, Discord, X
+Maria Helena Pereira;30;Feminino;15821;Nogueira;Tecnologia, Brinquedos, Pets;Média;Compra produtos de tecnologia mensalmente;Livros técnicos, Softwares, E-books;Telegram, X, Linkedin
+Sra. Maria Luísa Moraes;39;Feminino;3409;Siqueira;Indústria;Alta;Compra roupas em promoções;Ingressos para cinema, Blu-ray, Pop corn;Telegram, Facebook
+Raquel Macedo;37;Feminino;5337;Nunes do Galho;Indústria, Viagens;Alta;Compra produtos de automobilismo;Produtos para pets, Produtos de decoração;Pinterest, Blogs, Instagram
+Dr. Cauê Montenegro;46;Masculino;12160;Correia;Tecnologia, Automobilismo;Alta;Compra produtos de tecnologia mensalmente;Livros técnicos, Softwares, E-books;WeChat, X, Instagram
+João Lucas Pinto;37;Masculino;3244;da Mata da Mata;Brinquedos, Viagens;Média;Compra produtos para pets todo mês;Alimentos sem glúten, Produtos veganos, Suplementos nutricionais;Instagram, Discord, Facebook
+Alan Guimarães da Silva;29;Masculino;4000;Belo Horizonte;Esportes, Fitness, Móveis, Pet;Alta;Compra todo mês ração para seu animais de estimação. Além de suplementos de academia.;Suplementos, Ração de 15kg, Jogos eletrônicos;Facebook, Instagram, YouTube, TikTok
